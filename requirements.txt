@@ -1,0 +1,5 @@
+streamlit>=1.38.0
+pypdf>=4.3.0
+reportlab>=4.2.0
+pydantic>=2.9.0
+openai>=1.50.0
